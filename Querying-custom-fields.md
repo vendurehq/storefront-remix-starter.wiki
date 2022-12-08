@@ -1,4 +1,4 @@
-# Querying custom fields
+## Intro
 [Custom fields](https://www.vendure.io/docs/typescript-api/custom-fields/) are an easy way to extend Vendure's built-in datatypes and store additional information for your needs. Querying them from the Shop API in the Remix storefront requires a one-time setup, which is described below.
 
 Please note that these steps are necessary every time you wish to query new custom fields.
